@@ -21,6 +21,12 @@ talks:
     type: course
     title: "Bayesian Methods for Biomedical Data Science"
     where: "Physalia Courses, Virtual"
+  - date: "2027-08-02"
+    end: "2027-08-06"
+    type: course
+    title: "Microbiome Workshop"
+    where: "Dartmouth College, Hanover, NH"
+    note: "Joint with Leo Lahti and Tuomas Borman"
   - date: "2027-07-26"
     end: "2027-07-30"
     type: course
