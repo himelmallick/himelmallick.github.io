@@ -32,8 +32,8 @@ talks:
     type: course
     title: "Orchestrating Spatial Multimodal Analysis with Bioconductor"
     where: "Physalia Courses, Virtual"
-  - date: "2027-05-24"
-    end: "2027-05-28"
+  - date: "2027-06-07"
+    end: "2027-06-11"
     type: course
     title: "Orchestrating Multimodal AI with Bioconductor"
     where: "Physalia Courses, Virtual"
