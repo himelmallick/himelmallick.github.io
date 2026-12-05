@@ -173,7 +173,8 @@ talks:
     where: "2020 International Virtual Conference on Statistics, University of Al-Qadisiyyah, Al Diwaniyah, Iraq"
 
   # ---- Invited talks ----
-  - date: "2027-08"
+  - date: "2027-08-08"
+    end: "2027-08-12"
     type: invited
     title: "Foundation Models for Microbial Communities"
     where: "Joint Statistical Meetings (Invited Session), Chicago, IL"
