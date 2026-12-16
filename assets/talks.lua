@@ -92,7 +92,9 @@ function Pandoc(doc)
     end
   end
   table.sort(upcoming, function(a, b)
-    if text(a.date) ~= text(b.date) then return text(a.date) < text(b.date) end
+    if last_day(text(a.date)) ~= last_day(text(b.date)) then
+      return last_day(text(a.date)) < last_day(text(b.date))
+    end
     return a.position < b.position
   end)
   for _, group in pairs(past) do

@@ -38,6 +38,11 @@ talks:
     title: "Orchestrating Multimodal AI with Bioconductor"
     where: "Physalia Courses, Virtual"
     link: "https://www.physalia-courses.org/courses-workshops/multimodal-ai/"
+  - date: "2027-05-10"
+    end: "2027-05-14"
+    type: course
+    title: "Modeling Multimodal Nutrition Data"
+    where: "NUTRIx@Jacobs Center Spring School, Joachim Herz Foundation House, Covington, GA"
   - date: "2027-05-04"
     end: "2027-05-08"
     type: course
