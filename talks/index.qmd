@@ -32,6 +32,7 @@ talks:
     type: course
     title: "Orchestrating Spatial Multimodal Analysis with Bioconductor"
     where: "Physalia Courses, Virtual"
+    link: "https://www.physalia-courses.org/courses-workshops/spatial-multimodal/"
   - date: "2027-06-07"
     end: "2027-06-11"
     type: course
