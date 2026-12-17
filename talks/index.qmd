@@ -13,11 +13,11 @@ invited-shown: 10     # how many past invited talks to list
 #   link and note are optional
 talks:
   # ---- Short courses ----
-  - date: "2027-11"
+  - date: "2027-12"
     type: course
     title: "Causal AI Methods for Computational Biology"
     where: "Physalia Courses, Virtual"
-  - date: "2027-11"
+  - date: "2027-12"
     type: course
     title: "Bayesian Methods for Biomedical Data Science"
     where: "Physalia Courses, Virtual"
