@@ -6,53 +6,19 @@ description-meta: "Professional experience of Himel Mallick, PhD, FASA, in acade
 :::: {.timeline}
 
 ::: {.role}
-[2027 – Present]{.when}
-
-## WorldQuant Foundation Research Scholar
-
-[Weill Cornell Medicine, New York, NY]{.org}
-:::
-
-::: {.role}
-[Oct 2026 – Present]{.when}
-
-## Affiliate Faculty, Institute of Artificial Intelligence for Digital Health
-
-[Weill Cornell Medicine, New York, NY]{.org}
-:::
-
-::: {.role}
 [Apr 2023 – Present]{.when}
 
-## Principal Investigator (Tenure-track Faculty), Population Health Sciences
+## Principal Investigator
 
 [Cornell University, New York, NY]{.org}
 
 Building and managing a cross-disciplinary research group of computational scientists that brings powerful techniques associated with AI/ML/Statistics, Systems Biology, and Omics Data Science to create reverse translational solutions for target identification and biomarker discovery, significantly contributing to the understanding of complex biological processes, facilitate new treatments and cures, and improve public health outcomes
-:::
 
-::: {.role}
-[Nov 2025 – Present]{.when}
-
-## Assistant Professor of Population Health Sciences in Medicine, Gastroenterology and Hepatology
-
-[Weill Cornell Medicine, New York, NY]{.org}
-:::
-
-::: {.role}
-[Jun 2023 – Present]{.when}
-
-## Adjunct Faculty and Field Member, Statistics and Data Science
-
-[Cornell University, Ithaca, NY]{.org}
-:::
-
-::: {.role}
-[Jan 2025 – Present]{.when}
-
-## Affiliate Faculty, Cornell Center for Health Equity
-
-[Cornell University]{.org}
+- WorldQuant Foundation Research Scholar (2027 – Present)
+- Assistant Professor of Population Health Sciences in Medicine, Gastroenterology and Hepatology (Nov 2025 – Present)
+- Adjunct Faculty and Field Member, Statistics and Data Science (Jun 2023 – Present)
+- Affiliate Faculty, Cornell Center for Health Equity (Jan 2025 – Present)
+- Affiliate Faculty, Institute of Artificial Intelligence for Digital Health (Oct 2026 – Present)
 :::
 
 ::: {.role}
