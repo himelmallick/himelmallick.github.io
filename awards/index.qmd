@@ -4,6 +4,9 @@ description-meta: "Honors and awards of Himel Mallick, PhD, FASA."
 ---
 
 ::: {.honors}
+January 2027
+: [WorldQuant Foundation Research Scholar](https://phs.weill.cornell.edu/news/dr-himel-mallick-named-worldquant-foundation-research-scholar) (2027 – Present), New York, NY
+
 Fall 2025, Fall 2026
 : The Kidney Precision Medicine Project (KPMP) Fall Travel Grant, Washington, DC
 
